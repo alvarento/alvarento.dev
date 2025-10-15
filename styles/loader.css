@@ -1,0 +1,132 @@
+:root {
+  --size-loader: calc(max(90vw, 50rem) * 0.1);
+}
+
+.circle-text {
+  width: calc(var(--size-loader) * 2.625);
+  height: calc(var(--size-loader) * 2.625);
+  position: absolute;
+  animation: spin 12s linear infinite;
+
+  text {
+    fill: var(--primary-color);
+  }
+}
+
+.loader-box {
+  padding-bottom: 50px;
+  display: flex;
+  width: 100%;
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  span {
+    display: block;
+    font-weight: 400;
+  }
+
+  .loader-box__internal {
+    position: relative;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: calc(var(--size-loader) * 2.625);
+    height: calc(var(--size-loader) * 2.625);
+    border-radius: 50%;
+  }
+}
+
+.loader-box span {
+  margin-top: calc(var(--size-loader) * 0.25);
+  font-size: calc(var(--size-loader) * 0.17);
+  color: var(--primary-color);
+}
+
+.loader-box span:nth-child(2) {
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.loader {
+  --size: var(--size-loader);
+  --scale: calc(var(--size) / 120px);
+
+  position: relative;
+  width: var(--size);
+  height: calc(90px * var(--scale));
+  margin: 0 auto;
+}
+
+.loader:before {
+  content: "";
+  position: absolute;
+  bottom: calc(30px * var(--scale));
+  left: calc(50px * var(--scale));
+  height: calc(30px * var(--scale));
+  width: calc(30px * var(--scale));
+  border-radius: 50%;
+  background: var(--primary-color);
+  animation: loading-bounce 0.5s ease-in-out infinite alternate;
+}
+
+.loader:after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: calc(7px * var(--scale));
+  width: calc(45px * var(--scale));
+  border-radius: calc(4px * var(--scale));
+  box-shadow: 
+    0 calc(5px * var(--scale)) 0 var(--primary-color),
+    calc(-35px * var(--scale)) calc(50px * var(--scale)) 0 var(--primary-color),
+    calc(-70px * var(--scale)) calc(95px * var(--scale)) 0 var(--primary-color);
+  animation: loading-step 1s ease-in-out infinite;
+}
+
+@keyframes loading-bounce {
+  0% {
+    transform: scale(1, 0.7);
+  }
+  40% {
+    transform: scale(0.8, 1.2);
+  }
+  60% {
+    transform: scale(1, 1);
+  }
+  100% {
+    bottom: calc(140px * var(--scale));
+  }
+}
+
+@keyframes loading-step {
+  0% {
+    box-shadow: 
+      0 calc(10px * var(--scale)) 0 rgba(0, 0, 0, 0),
+      0 calc(10px * var(--scale)) 0 var(--primary-color),
+      calc(-35px * var(--scale)) calc(50px * var(--scale)) 0 var(--primary-color),
+      calc(-70px * var(--scale)) calc(90px * var(--scale)) 0 var(--primary-color);
+  }
+  100% {
+    box-shadow: 
+      0 calc(10px * var(--scale)) 0 var(--primary-color),
+      calc(-35px * var(--scale)) calc(50px * var(--scale)) 0 var(--primary-color),
+      calc(-70px * var(--scale)) calc(90px * var(--scale)) 0 var(--primary-color),
+      calc(-70px * var(--scale)) calc(90px * var(--scale)) 0 rgba(0, 0, 0, 0);
+  }
+}
+
+/* Animation - Circular Text */
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

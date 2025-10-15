@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/style.css" />
+    <title>Álvaro Nascimento | Portfólio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Default meta tags for Open Graph -->
+    <meta property="og:title" content="Álvaro Nascimento | Portfólio" />
+    <meta
+      property="og:description"
+      content="Portfólio de Álvaro Nascimento | Desenvolvedor Web"
+    />
+    <meta
+      property="og:image"
+      content="https://alvarento.dev/assets/images/og-capa.png"
+    />
+    <meta property="og:url" content="https://alvarento.dev" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="alvarento.dev" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="description" content="Portfólio de Álvaro Nascimento | Desenvolvedor Web" />
+    <link
+      rel="icon"
+      href="/favicon-light.svg"
+      media="(prefers-color-scheme: light)"
+    />
+    <link
+      rel="icon"
+      href="/favicon-dark.svg"
+      media="(prefers-color-scheme: dark)"
+    />
+  </head>
+  <body>
+    <button class="toggle-theme" title="Alterar Tema">
+      <span class="material-symbols-outlined toggle-theme__icon"></span>
+    </button>
+    <div class="logo">
+      <i class="logo__img"></i>
+    </div>
+    <main class="main">
+      <div class="container">
+        <div class="loader-box">
+          <div class="loader-box__internal">
+            <span class="loader"></span>
+            <svg viewBox="0 0 200 200" class="circle-text">
+              <defs>
+                <path
+                  id="textCircle"
+                  d="M 100,100 m -85,0 a 85,85 0 1,1 170,0 a 85,85 0 1,1 -170,0"
+                />
+              </defs>
+              <text font-size="9" fill="#000" font-family="poppins, sans-serif" letter-spacing="2">
+                <textPath class="text" href="#textCircle" startOffset="0%">
+                   Portfólio em construção • Portfólio em construção • Portfólio em construção 
+                </textPath>
+              </text>
+            </svg>
+          </div>
+        </div>
+        <div class="social-links">
+          <a
+            class="social-links__item"
+            href="https://linkedin.com/in/alvarento"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <i class="icon icon-linkedin social-links__icon"></i>
+            <span class="social-links__text">linkedin.com/in/alvarento</span>
+          </a>
+          <a
+            class="social-links__item"
+            href="https://github.com/alvarento"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <i class="icon icon-github social-links__icon"></i>
+            <span class="social-links__text">github.com/alvarento</span>
+          </a>
+          <a
+            class="social-links__item"
+            href="https://alvarento.com"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <i class="icon icon-alvarento-selo social-links__icon"></i>
+            <span class="social-links__text">alvarento.com</span>
+            <div class="tooltip"></div>
+          </a>
+          <a
+            class="social-links__item"
+            href="mailto:contato@alvarento.dev"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <i class="icon icon-email social-links__icon"></i>
+            <span class="social-links__text">contato@alvarento.dev</span>
+          </a>
+        </div>
+      </div>
+    </main>
+    <script src="/js/handleTheme.js"></script>
+  </body>
+</html>
